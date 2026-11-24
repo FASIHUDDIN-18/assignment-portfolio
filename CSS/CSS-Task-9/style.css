@@ -1,0 +1,342 @@
+.head{
+    background-color: skyblue;
+    height: 80px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 4;
+    .h1{
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        word-spacing: 20px;
+        font-size: 20px;
+    }
+    .p{
+        display: flex;
+        flex-direction: row;
+        justify-content: right;
+        font-size: 20px;
+    }
+    img{
+        min-width: 30px;
+        max-width: 30px;
+        min-height: 30px;
+        max-height: 30px;
+    }
+}
+.Navbar{
+    background-color: white;
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    .search{
+        width: 800px;
+        height: 40px;
+        font-size: 16px;
+    }
+    button{
+        height: 40px;
+        font-size: 20px;
+        background-color: black;
+        color: white;
+        border: 0px;
+        img{
+            width: 10px;
+            height: 10px;
+            text-align: center;
+        }
+    }
+}
+.select{
+    width: 300px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: left, center;
+
+}
+.link{
+    position: absolute;
+    top: 105px;
+    left: 35px;
+    p{
+        position: relative;
+        top: 80px;
+        left: 300px;
+        word-spacing: 10px;
+        font-size: 20px;
+    }
+}
+.img{
+    position: relative;
+    top: 300px;
+    left: 70px;
+    width: 1250px;
+}
+.images{
+        width: 1200px;
+        position: relative;
+        top: 350px;
+        left: 100px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;   
+        img{
+            background-color: gainsboro;
+            width: 100px;
+        height: 110px;
+        border-radius: 10px;
+            text-align: center;
+        }
+        
+}
+.para{
+    position: relative;
+    top: 340px;
+    left: 180px;    
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    float: left;
+    clear: right;
+}
+.pre{
+    float: right;
+    clear: left;
+    position: relative;
+    top: 260px;
+    right: 220px;    
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.card{
+        width: 1100px;
+        position: relative;
+        top: 450px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;   
+        .iPhone{
+            background-color: white;
+            border: 1px solid black; 
+        border-radius: 8px;
+        padding: 220px 0.8px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGgtOuN-8NXSkpQl69CxmxbjFE1LQOqUDuSPCSPBYY73LWrAqsml-AUxA&s=10);
+        background-repeat: no-repeat;
+        min-width: 190px;
+        max-width: 190px;
+        min-height: 50px;
+        max-height: 50px;
+        background-size: 200px;
+        p{
+            position: relative;
+            top: 160px;
+            left: 10px;
+            font-size: 15px;
+        }
+    }
+        .Google{
+            background-color: white;
+            border: 1px solid black; 
+        border-radius: 8px;
+        padding: 220px 0.8px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQRNZM_gCnKjsWyHtPvSjhWA2YRekw5CMQPkNPoXQlS0NbbtNiKiR9VlNc&s=10);
+        background-repeat: no-repeat;
+        min-width: 190px;
+        max-width: 190px;
+        min-height: 50px;
+        max-height: 50px;
+        background-size: 200px;        
+        p{
+            position: relative;
+            top: 160px;
+            left: 10px;
+            font-size: 14px;
+        }
+    }
+        .Apple{
+            background-color: white;
+            border: 1px solid black; 
+        border-radius: 8px;
+        padding: 220px 0.8px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp0nE2w4EcGicQIG1zsqB_BXybPlH-11136JYSw61Avt3pX8v6eRrRmfk&s=10);
+        background-repeat: no-repeat;
+        min-width: 190px;
+        max-width: 190px;
+        min-height: 50px;
+        max-height: 50px;
+        background-size: 200px;        
+        p{
+            position: relative;
+            top: 160px;
+            left: 10px;
+            font-size: 14px;
+        }
+    }
+        .Vivo{
+            background-color: white;
+            border: 1px solid black; 
+        border-radius: 8px;
+        padding: 220px 0.8px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbxi9eA_DSW7QblFnpsC9Yyy0v7MCK3SMRH7rdBeL0tzDbFyxRSSlMBoXA&s=10);
+        background-repeat: no-repeat;
+        min-width: 190px;
+        max-width: 190px;
+        min-height: 50px;
+        max-height: 50px;
+        background-size: 200px;        
+        p{
+            position: relative;
+            top: 160px;
+            left: 10px;
+            font-size: 14px;
+        }
+    }
+
+}
+.image{
+    position: relative;
+    top: 600px;
+    left: 5px;
+    width: 1250px;
+    border-radius: 10px;
+}
+.parag{
+    position: relative;
+    top: 880px;
+    left: 180px;    
+    font-size: 30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    float: left;
+    clear: right;
+}
+.paragraph{
+    float: right;
+    clear: left;
+    position: relative;
+    top: 730px;
+    right: 220px;    
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.cards{
+        width: 1100px;
+        position: relative;
+        top: 800px;
+        left: 180px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;   
+        .Vehlces{
+            background-color: white;
+            border: 1px solid black; 
+        border-radius: 8px;
+        padding: 220px 0.8px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEmDo-m-qJLmhyiBvjD1pfa9rJqv3byt0aTJF4yadXe0UIvQ1968KiroPH&s=10);
+        background-repeat: no-repeat;
+        min-width: 190px;
+        max-width: 190px;
+        min-height: 50px;
+        max-height: 50px;
+        background-size: 200px;
+        p{
+            position: relative;
+            top: 160px;
+            left: 10px;
+            font-size: 15px;
+        }
+    }
+        .BMW{
+            background-color: white;
+            border: 1px solid black; 
+        border-radius: 8px;
+        padding: 220px 0.8px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgR9K1f4VkRQDNvpC5pjWYDnt9x6p27kxJAFN79OoKmhyZxJtfSBJiMQgX&s=10);
+        background-repeat: no-repeat;
+        min-width: 190px;
+        max-width: 190px;
+        min-height: 50px;
+        max-height: 50px;
+        background-size: 200px;        
+        p{
+            position: relative;
+            top: 160px;
+            left: 10px;
+            font-size: 14px;
+        }
+    }
+        .bus{
+            background-color: white;
+            border: 1px solid black; 
+        border-radius: 8px;
+        padding: 220px 0.8px;
+        background-image: url(https://images.pexels.com/photos/32666529/pexels-photo-32666529.jpeg?cs=srgb&dl=pexels-brianjiz-32666529.jpg&fm=jpg);
+        background-repeat: no-repeat;
+        min-width: 190px;
+        max-width: 190px;
+        min-height: 50px;
+        max-height: 50px;
+        background-size: 200px;        
+        p{
+            position: relative;
+            top: 160px;
+            left: 10px;
+            font-size: 14px;
+        }
+    }
+        .kawasaki{
+            background-color: white;
+            border: 1px solid black; 
+        border-radius: 8px;
+        padding: 220px 0.8px;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaabwFe-FfwmaVW5DmwpL_trYrSAyaY-yG6tyWR_ehTejEKOMNcjEE23EM&s=10);
+        background-repeat: no-repeat;
+        min-width: 190px;
+        max-width: 190px;
+        min-height: 50px;
+        max-height: 50px;
+        background-size: 200px;        
+        p{
+            position: relative;
+            top: 160px;
+            left: 10px;
+            font-size: 14px;
+        }
+    }
+
+}
+.laft{
+    position: absolute;
+    top: 2820px;
+    left: 0;
+    right: 0;
+    height: 70px;
+    background-color: darkgreen;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-size: 20px;
+}
+.one{
+    position: absolute;
+    top: 2500px;
+    left: 0;
+    right: 0;
+    background-color: rgb(255, 251, 251);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+.two{
+    position: absolute;
+    top: 2700px;
+    left: 0;
+    right: 0;
+    background-color: rgb(218, 218, 218);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
