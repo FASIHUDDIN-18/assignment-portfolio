@@ -2,16 +2,20 @@
 /* Introduction Box */
 .infomation {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: flex-start;
+    justify-content: space-evenly;
     gap: 25px;
     background-color: #111827;
+    height: 310px;
     padding: 20px;
     border-radius: 15px;
 }
 
 /* Image */
 .infomation img {
+    position: relative;
+    right: 250px;
     width: 300px;
     height: 300px;
     object-fit: cover;
@@ -21,14 +25,23 @@
 
 /* Text */
 .infomation p {
+    position: relative;
+    bottom: 220px;
+    left: 200px;
     color: #FFFFFF;
-    font-size: 16px;
+    font-size: 20px;
     margin: 8px 0;
+}
+.info{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 300px;
 }
 
 /* Mobile Responsive */
-@media (max-width: 600px) {
-    .infomation {
+@media (max-width: 50px) {
+    .infomation, .infomation p, .infomation img, .info {
         flex-direction: column;
         text-align: center;
     }
@@ -53,7 +66,11 @@ header a {
     font-weight: 600;
     transition: 0.3s;
 }
-:visited{
+::selection{
+    color: crimson;
+}
+
+:active{
     color: white;
 }
 
@@ -101,7 +118,7 @@ header a:hover {
 }
 
 /* Mobile Responsive */
-@media (max-width: 600px) {
+@media (max-width: 50px) {
     .html button, .css button {
         width: 100%;
     }
@@ -110,6 +127,7 @@ header a:hover {
     text-align: center;
 }
 .GitHub button {
+    font-size: 18px;
     padding: 12px 35px;
     background-color: #10B981;
     border: none;
