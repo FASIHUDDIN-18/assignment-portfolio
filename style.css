@@ -53,6 +53,9 @@ header a {
     font-weight: 600;
     transition: 0.3s;
 }
+:visited{
+    color: white;
+}
 
 /* Hover Effect */
 header a:hover {
