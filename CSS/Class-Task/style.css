@@ -82,5 +82,17 @@ a:active{
     align-items: center;
     color: black;
     position: relative;
-    
+    top: 850px;
+}
+.items{
+    position: relative;
+    top: 1000px;
+    display: flex;
+    justify-content: center;
+    img{
+        width: 150px;
+        height: 150px;
+        background-color: aquamarine;
+        border-radius: 100px;
+    }
 }
