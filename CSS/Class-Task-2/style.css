@@ -75,6 +75,7 @@ header{
         align-items: center;
         display: flex;
         justify-content: space-evenly;
+        color: black;
     }
     background-color: white;
     border-radius: 50px;
