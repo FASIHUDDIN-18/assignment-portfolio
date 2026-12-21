@@ -1,4 +1,4 @@
-body{
+.body{
     font-family: "Google Sans", sans-serif;
 }
 ::selection{
@@ -12,6 +12,8 @@ header{
     left: 0;
     color: gray;
     z-index: 4;
+    grid-template-areas: "header header header";
+    grid-area: header;
     .all:hover{
         color: black;
     }
@@ -97,6 +99,10 @@ header{
     }
     }
 }
+.container{
+    grid-template-areas: "main main main";
+    grid-area: main;
+}
 .container, .nav{
     display: grid;
     grid-template-columns: repeat(6, 1fr);
@@ -149,6 +155,9 @@ header{
         background-color: #f7f7f7;
         padding: 20px;
         margin-top: 50px;
+        justify-items: center;
+        grid-template-areas: "footer footer footer";
+        grid-area: footer;
         .footer h3{
             font-size: 20px;
             color: black;
