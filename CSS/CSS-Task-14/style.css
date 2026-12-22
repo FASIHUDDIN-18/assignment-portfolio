@@ -1,0 +1,24 @@
+header{
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    padding: 20px;
+    background-color: #f7f0e6;
+    display: flex;
+    flex-direction: row;
+    font-size: 18px;
+    .header img{
+       width: 250px;
+       height: 50px;
+    }
+    ul{
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+    } 
+}
